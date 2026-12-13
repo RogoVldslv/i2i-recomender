@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+*.parquet
+answer.csv
+.DS_Store
+.idea/
